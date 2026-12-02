@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+joblib
+chromadb
+pydantic
+requests
+langchain-core
+sentence-transformers

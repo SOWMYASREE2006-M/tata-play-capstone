@@ -1,0 +1,31 @@
+ticket_text,true_category,predicted_category
+I want to upgrade to the Standard HD plan from my next cycle.,plan_change,plan_change
+Subscriber ID TP01583. The bill shows an extra add-on pack that I never asked for.,billing,billing
+Sound is fine but the screen goes black on sports channels. Need a fix immediately.,signal,signal
+Payment was made yesterday but the subscription is still off.,billing,billing
+Sound is fine but the screen goes black on sports channels. Thanks.,signal,signal
+I want to close my connection from next month. Need a fix immediately.,cancellation,billing
+Subscriber ID TP00727. I want to close my connection from next month.,cancellation,cancellation
+"I was charged twice for the February recharge, please return the extra amount.",billing,billing
+Subscriber ID TP00693. Can I get HD channels on my current pack?,plan_change,plan_change
+How can I switch to a cheaper plan?,plan_change,plan_change
+Subscriber ID TP01607. The picture is fine but I was charged twice this month and want a refund.,billing,billing
+Subscriber ID TP00189. Payment was made yesterday but the subscription is still off.,billing,billing
+Subscriber ID TP02338. Payment was made yesterday but the subscription is still off.,billing,billing
+I am closing the account because the price is too high.,cancellation,cancellation
+"Subscriber ID TP01253. My last recharge went through fine, now I want to move to the Premium plan.",plan_change,plan_change
+Payment was made yesterday but the subscription is still off.,billing,billing
+Subscriber ID TP00916. I want to upgrade to the Premium plan from my next cycle.,plan_change,plan_change
+My recharge of INR 999 failed but the money was deducted from my bank account.,billing,billing
+Subscriber ID TP01529. The picture keeps freezing on every channel since this morning.,signal,signal
+"Subscriber ID TP02208. I was charged twice for the February recharge, please return the extra amount.",billing,billing
+"Please cancel my subscription, I am shifting abroad.",cancellation,cancellation
+Subscriber ID TP00821. The picture keeps freezing on every channel since this morning.,signal,signal
+Subscriber ID TP02135. The bill shows an extra add-on pack that I never asked for.,billing,billing
+"I was charged twice for the February recharge, please return the extra amount. Need a fix immediately.",billing,billing
+Subscriber ID TP02382. Please add a regional language pack to my plan.,plan_change,plan_change
+"Please remove the add-on pack, I do not use it.",plan_change,plan_change
+Subscriber ID TP01960. There is no signal on my set top box after the rain.,signal,signal
+"Subscriber ID TP02248. I do not want to cancel, but there is no signal since last night. Please help.",signal,signal
+Subscriber ID TP00979. Set top box shows error E61 and nothing plays.,signal,signal
+"Please cancel my subscription, I am shifting abroad.",cancellation,cancellation
